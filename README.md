@@ -42,6 +42,14 @@ Weekly performance data (impressions, clicks, CTR, CPC, spend, conversions,
 CVR, CPA, revenue, and ROAS) is available in
 [`data/weekly_metrics.csv`](data/weekly_metrics.csv).
 
+### Visualizations
+
+**ROAS trend (weekly)**
+![ROAS weekly trend](images/roas-trend.png)
+
+**CPA trend (weekly)**
+![CPA weekly trend](images/cpa-trend.png)
+
 ### Key learnings and skills demonstrated
 - Analytical thinking applied to data-driven decision-making.
 - Strategic planning of digital ad campaigns.
